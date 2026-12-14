@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "RANJIT WAGH | Associate Professor",
+    "title": "Prof.RANJIT WAGH | Assistance Professor",
     "description": "Teaching, research and publications of RANJIT WAGH.",
     "footer": "Built with Next.js"
   },
@@ -17,12 +17,12 @@
   "profile": {
     "name": "PROF.RANJIT WAGH",
     "role": "Assistant Professor, Electronics and telecommuinication dept",
-    "institution": "Your College Name",
-    "tagline": "I teach data structures and machine learning, and I help students turn ideas into working projects.",
+    "institution": "GH RAISONI ENGINERRING COLLEGEAND MANAGEMENT COLLEGE ",
+    "tagline": "I teach digital electronics, and I help students turn ideas into working projects.",
     "photo": "",
-    "email": "ananya.rao@example.edu",
+    "email": "",ranjit.wagh@raisoni.net
     "phone": "",
-    "location": "Bengaluru, India",
+    "location": "JALGAON, India",
     "ctaText": "Get in touch",
     "ctaLink": "#contact",
     "links": [
@@ -33,7 +33,7 @@
       {
         "label": "Google Scholar",
         "url": "https://scholar.google.com/"
-      }
+      }s
     ]
   },
   "sections": [
@@ -42,7 +42,7 @@
       "type": "text",
       "title": "About Me",
       "visible": true,
-      "body": "I have 12 years of teaching experience in undergraduate and postgraduate computer science. My classes focus on hands-on learning: every concept is followed by a small project.\n\nOutside the classroom I mentor student teams for hackathons and coordinate the department's AI club.",
+      "body": "I have 15 years of teaching experience in undergraduate . My classes focus on hands-on learning: every concept is followed by a small project.\n\nOutside the classroom I mentor student teams for hackathons and coordinate the department's AI club.",
       "items": []
     },
     {
@@ -93,9 +93,9 @@
           "description": "Thesis on adaptive learning systems."
         },
         {
-          "title": "M.Tech in Computer Science",
-          "subtitle": "University Name",
-          "period": "2012",
+          "title": "M.Tech in embedded and vlsi design",
+          "subtitle": "RGPV BHOPAL",
+          "period": "2016",
           "description": ""
         }
       ]
@@ -164,7 +164,7 @@
       "body": "",
       "items": [
         {
-          "value": "12+",
+          "value": "15+",
           "label": "Years teaching"
         },
         {
