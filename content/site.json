@@ -20,7 +20,7 @@
     "institution": "GH RAISONI ENGINERRING COLLEGEAND MANAGEMENT COLLEGE ",
     "tagline": "I teach digital electronics, and I help students turn ideas into working projects.",
     "photo": "",
-    "email": "",ranjit.wagh@raisoni.net
+    "email": "ranjit.wagh@raisoni.net",
     "phone": "",
     "location": "JALGAON, India",
     "ctaText": "Get in touch",
@@ -33,7 +33,7 @@
       {
         "label": "Google Scholar",
         "url": "https://scholar.google.com/"
-      }s
+      }
     ]
   },
   "sections": [
@@ -42,7 +42,7 @@
       "type": "text",
       "title": "About Me",
       "visible": true,
-      "body": "I have 15 years of teaching experience in undergraduate . My classes focus on hands-on learning: every concept is followed by a small project.\n\nOutside the classroom I mentor student teams for hackathons and coordinate the department's AI club.",
+      "body": "With 15 years of experience in undergraduate education, I am dedicated to helping students connect core concepts with practical applications. My teaching approach emphasizes experiential learning, guiding students from foundational theory to hands-on projects that build confidence and problem-solving skills.\n\nBeyond the classroom, I mentor student teams preparing for hackathons and contribute to the department's AI club. I am committed to fostering curiosity, collaboration, and innovation in the next generation of engineers.",
       "items": []
     },
     {
